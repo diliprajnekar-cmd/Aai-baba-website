@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>आई-बाबा — माझं सर्वस्व 💛</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Baloo+2:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --saffron:    #FF9933;
+  --saffron2:   #FF6B00;
+  --gold:       #F7C948;
+  --gold2:      #E8A020;
+  --cream:      #FFF8EC;
+  --warm:       #FFF3DC;
+  --rust:       #C85A0A;
+  --deep:       #1A0A00;
+  --brown:      #5C2A00;
+  --green:      #138808;
+  --green2:     #1DB510;
+  --pink:       #FF6B8A;
+  --rose:       #FFE0E8;
+  --purple:     #8B5CF6;
+  --text-dark:  #2D1500;
+  --text-mid:   #6B3A1F;
+  --text-light: #9A6040;
+  --white:      #FFFFFF;
+  --shadow-warm: 0 8px 40px rgba(255,153,51,0.2);
+  --shadow-gold: 0 4px 24px rgba(247,201,72,0.3);
+  --r: 20px;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #FFF8EC;
+  color: var(--text-dark);
+  font-family: 'Baloo 2', 'Noto Sans Devanagari', sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* ══ HERO SECTION ══ */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #FF9933 0%, #FF6B00 40%, #C85A0A 70%, #7A2E00 100%);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center; padding: 40px 20px;
+  position: relative; overflow: hidden;
+}
+
+/* Rangoli bg pattern */
+.hero::before {
+  content:'';
+  position:absolute; inset:0;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,0.06) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255,255,255,0.06) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(247,201,72,0.08) 0%, transparent 60%);
+}
+
+/* Floating diyas / flowers */
+.hero-deco {
+  position:absolute; pointer-events:none;
+  font-size: 1.8rem; opacity:0.25;
+  animation: floatDeco var(--dur,8s) ease-in-out infinite alternate;
+}
+@keyframes floatDeco {
+  from { transform: translate(0,0) rotate(0deg); }
+  to   { transform: translate(var(--tx,10px), var(--ty,-15px)) rotate(var(--rot,10deg)); }
+}
+
+.hero-inner { position:relative; z-index:1; max-width:420px; width:100%; }
+
+/* Diya lamp */
+.diya-wrap {
+  margin-bottom:20px;
+  animation: dipDiya 3s ease-in-out infinite;
+}
+@keyframes dipDiya { 0%,100%{transform:scale(1) rotate(-2deg);} 50%{transform:scale(1.06) rotate(2deg);} }
+
+.diya-emoji { font-size: clamp(4rem,18vw,6rem); display:block; filter:drop-shadow(0 0 20px rgba(255,200,50,0.9)) drop-shadow(0 0 40px rgba(255,150,0,0.6)); }
+
+.hero-tag {
+  display:inline-block; background:rgba(255,255,255,0.18);
+  border:1px solid rgba(255,255,255,0.35); border-radius:99px;
+  padding:5px 16px; font-size:0.75rem; font-weight:600;
+  color:rgba(255,255,255,0.9); letter-spacing:2px;
+  text-transform:uppercase; margin-bottom:14px;
+  backdrop-filter:blur(8px);
+}
+
+.hero-title {
+  font-family: 'Tiro Devanagari Marathi', serif;
+  font-size: clamp(2.6rem,12vw,4.5rem);
+  line-height: 1.15;
+  color: #FFFFFF;
+  text-shadow: 0 2px 20px rgba(0,0,0,0.3), 0 0 60px rgba(255,220,100,0.4);
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+.hero-title span {
+  color: var(--gold);
+  text-shadow: 0 0 30px rgba(247,201,72,0.8), 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.hero-sub {
+  font-size: clamp(1rem,4vw,1.2rem);
+  color: rgba(255,255,255,0.85);
+  line-height: 1.7;
+  margin-bottom: 28px;
+  font-weight: 500;
+}
+
+/* Scroll cue */
+.scroll-cue {
+  position:absolute; bottom:28px; left:50%; transform:translateX(-50%);
+  color:rgba(255,255,255,0.5); font-size:0.75rem; letter-spacing:2px;
+  text-transform:uppercase; display:flex; flex-direction:column; align-items:center; gap:6px;
+  animation: fadeUpDown 2s ease-in-out infinite;
+}
+@keyframes fadeUpDown { 0%,100%{opacity:0.4;transform:translateX(-50%) translateY(0);} 50%{opacity:0.9;transform:translateX(-50%) translateY(6px);} }
+.scroll-arrow { font-size:1.2rem; }
+
+/* ══ SECTION BASE ══ */
+section { padding: 60px 20px; position:relative; overflow:hidden; }
+
+.section-inner { max-width:460px; margin:0 auto; }
+
+/* ══ SECTION LABEL ══ */
+.sec-label {
+  display:inline-flex; align-items:center; gap:8px;
+  background:rgba(255,153,51,0.1); border:1px solid rgba(255,153,51,0.25);
+  border-radius:99px; padding:5px 14px;
+  font-size:0.7rem; font-weight:700; letter-spacing:2px; text-transform:uppercase;
+  color:var(--saffron2); margin-bottom:14px;
+}
+
+/* ══ CARD ══ */
+.card {
+  background: #FFFFFF;
+  border-radius: var(--r);
+  box-shadow: 0 4px 30px rgba(200,90,10,0.12), 0 1px 4px rgba(0,0,0,0.06);
+  padding: 28px 24px;
+  position: relative; overflow: hidden;
+}
+.card::after {
+  content:''; position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--saffron),var(--gold),var(--saffron2));
+}
+
+/* ══ QUOTE BLOCKS ══ */
+.quote-block {
+  background: linear-gradient(135deg, #FFF3DC, #FFF8F0);
+  border-left: 4px solid var(--saffron);
+  border-radius: 0 16px 16px 0;
+  padding: 18px 20px;
+  margin: 16px 0;
+  position:relative;
+}
+.quote-block::before {
+  content:'"';
+  position:absolute; top:-10px; left:12px;
+  font-size:4rem; color:var(--saffron); opacity:0.2;
+  font-family:'Tiro Devanagari Marathi',serif; line-height:1;
+}
+.quote-text {
+  font-family: 'Tiro Devanagari Marathi', serif;
+  font-size: clamp(1rem,4vw,1.15rem);
+  line-height: 1.8;
+  color: var(--text-dark);
+  font-style: italic;
+}
+.quote-author { font-size:0.78rem; color:var(--text-light); margin-top:8px; font-weight:600; }
+
+/* ══ BIG EMOTION CARDS ══ */
+.emotion-card {
+  border-radius: 24px;
+  padding: 32px 24px;
+  margin-bottom: 16px;
+  text-align:center;
+  position:relative; overflow:hidden;
+}
+.emotion-card.aai {
+  background: linear-gradient(145deg, #FFF0F5, #FFE0EB);
+  border: 1.5px solid rgba(255,107,138,0.25);
+}
+.emotion-card.baba {
+  background: linear-gradient(145deg, #FFF8E0, #FFF0C0);
+  border: 1.5px solid rgba(247,201,72,0.35);
+}
+.emotion-card.both {
+  background: linear-gradient(145deg, #F0F8FF, #E8F4FF);
+  border: 1.5px solid rgba(100,160,255,0.25);
+}
+
+.emotion-emoji {
+  font-size: clamp(3rem,14vw,5rem);
+  display: block; margin-bottom: 12px;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.15));
+  animation: emoBounce 3s ease-in-out infinite;
+}
+@keyframes emoBounce { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-8px);} }
+
+.emotion-title {
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:clamp(1.4rem,6vw,2rem); font-weight:700;
+  line-height:1.2; margin-bottom:10px;
+  color:var(--text-dark);
+}
+.emotion-body {
+  font-size:clamp(0.88rem,3.5vw,1rem);
+  line-height:1.85; color:var(--text-mid);
+  font-weight:500;
+}
+
+/* ══ AAI SECTION ══ */
+.aai-section {
+  background: linear-gradient(180deg, #FFF8EC 0%, #FFE8F0 50%, #FFF0F5 100%);
+}
+
+/* ══ BABA SECTION ══ */
+.baba-section {
+  background: linear-gradient(180deg, #FFF5E0 0%, #FFF8EC 100%);
+}
+
+/* ══ TOGETHER SECTION ══ */
+.together-section {
+  background: linear-gradient(180deg, #F5F0FF 0%, #EEF5FF 50%, #F0FFF5 100%);
+}
+
+/* ══ LETTER STYLE ══ */
+.letter-wrap {
+  background:#FFFDF5;
+  border-radius:20px;
+  border:1.5px solid rgba(247,201,72,0.3);
+  box-shadow: 0 8px 40px rgba(200,90,10,0.1), inset 0 1px 0 rgba(255,255,255,0.8);
+  padding:30px 24px 24px;
+  position:relative;
+}
+.letter-wrap::before {
+  content:'📜';
+  position:absolute; top:-18px; left:50%; transform:translateX(-50%);
+  font-size:2.2rem; filter:drop-shadow(0 4px 8px rgba(0,0,0,0.15));
+}
+.letter-header {
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:clamp(1.1rem,4.5vw,1.3rem);
+  color:var(--saffron2); margin-bottom:14px;
+  text-align:center; font-weight:700;
+}
+.letter-body {
+  font-size:clamp(0.88rem,3.5vw,1rem);
+  line-height:2; color:var(--text-dark);
+  font-weight:500;
+}
+.letter-body p { margin-bottom:12px; }
+.letter-sign {
+  text-align:right; margin-top:16px;
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:1rem; color:var(--saffron2); font-style:italic;
+}
+
+/* ══ HIGHLIGHT TEXT ══ */
+.hl-saffron { color:var(--saffron2); font-weight:700; }
+.hl-gold    { color:var(--gold2);    font-weight:700; }
+.hl-green   { color:var(--green);    font-weight:700; }
+.hl-pink    { color:#E05070;         font-weight:700; }
+
+/* ══ DIVIDER ══ */
+.divider {
+  display:flex; align-items:center; gap:12px; margin:24px 0;
+}
+.divider-line { flex:1; height:1px; background:linear-gradient(90deg,transparent,rgba(255,153,51,0.3),transparent); }
+.divider-icon { font-size:1.2rem; flex-shrink:0; }
+
+/* ══ PHOTO FRAME (emoji) ══ */
+.frame {
+  display:inline-flex; align-items:center; justify-content:center;
+  width:90px; height:90px; border-radius:50%;
+  background:linear-gradient(135deg,var(--saffron),var(--gold));
+  box-shadow:0 4px 20px rgba(255,153,51,0.4), 0 0 0 4px rgba(255,153,51,0.15);
+  font-size:2.8rem; flex-shrink:0;
+}
+
+.frame-row { display:flex; align-items:center; gap:18px; margin-bottom:20px; }
+.frame-text h3 {
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:clamp(1.1rem,5vw,1.4rem); margin-bottom:4px; color:var(--text-dark);
+}
+.frame-text p { font-size:0.85rem; color:var(--text-mid); line-height:1.6; font-weight:500; }
+
+/* ══ PROMISE SECTION ══ */
+.promise-section {
+  background: linear-gradient(160deg, #1A0A00 0%, #3D1A00 50%, #1A0800 100%);
+  padding: 70px 20px;
+}
+.promise-section .sec-label { background:rgba(247,201,72,0.15); border-color:rgba(247,201,72,0.3); color:var(--gold); }
+
+.promise-title {
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:clamp(1.8rem,8vw,3rem); color:var(--gold);
+  text-shadow:0 0 30px rgba(247,201,72,0.5);
+  margin-bottom:8px; line-height:1.2;
+}
+.promise-sub { color:rgba(255,255,255,0.6); font-size:0.9rem; margin-bottom:28px; line-height:1.6; }
+
+.promise-items { display:flex; flex-direction:column; gap:14px; margin-bottom:28px; }
+.promise-item {
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:16px; padding:16px 18px;
+  display:flex; align-items:flex-start; gap:14px;
+  animation: slideIn 0.5s cubic-bezier(0.22,1,0.36,1) both;
+}
+@keyframes slideIn { from{opacity:0;transform:translateX(-20px);} to{opacity:1;transform:translateX(0);} }
+.promise-item-icon { font-size:1.8rem; flex-shrink:0; margin-top:2px; }
+.promise-item-text { flex:1; }
+.promise-item-title { font-weight:700; color:#FFF; font-size:0.95rem; margin-bottom:3px; }
+.promise-item-desc  { font-size:0.82rem; color:rgba(255,255,255,0.55); line-height:1.6; }
+
+/* ══ STATS SECTION ══ */
+.love-stat {
+  display:flex; flex-direction:column; gap:12px;
+  margin:20px 0;
+}
+.lstat {
+  display:flex; align-items:center; gap:12px;
+}
+.lstat-label { font-size:0.78rem; font-weight:700; color:var(--text-light); width:100px; text-align:right; text-transform:uppercase; letter-spacing:1px; flex-shrink:0; }
+.lstat-track { flex:1; height:10px; background:rgba(0,0,0,0.06); border-radius:99px; overflow:hidden; }
+.lstat-fill {
+  height:100%; border-radius:99px;
+  animation: fillBar 2s 0.5s cubic-bezier(0.22,1,0.36,1) both;
+}
+@keyframes fillBar { from{width:0%;} }
+.lstat-val { font-weight:800; font-size:0.88rem; color:var(--text-dark); width:44px; }
+
+/* ══ FINAL SECTION ══ */
+.final-section {
+  background: linear-gradient(180deg, #FFF8EC 0%, #FFFDF5 100%);
+  text-align:center; padding:70px 20px 80px;
+}
+
+.final-big {
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:clamp(1.8rem,8vw,3rem);
+  line-height:1.3; color:var(--text-dark);
+  margin-bottom:12px;
+}
+.final-big span { color:var(--saffron2); }
+
+.final-heart {
+  font-size:clamp(3.5rem,15vw,6rem);
+  display:block; margin:16px 0;
+  animation:heartbeat 1.4s ease-in-out infinite;
+  filter:drop-shadow(0 0 20px rgba(255,80,100,0.5));
+}
+@keyframes heartbeat {
+  0%,100%{transform:scale(1);}
+  14%    {transform:scale(1.15);}
+  28%    {transform:scale(1);}
+  42%    {transform:scale(1.1);}
+  70%    {transform:scale(1);}
+}
+
+.namaste-wrap {
+  display:inline-flex; align-items:center; justify-content:center;
+  width:100px;height:100px;border-radius:50%;
+  background:linear-gradient(135deg,var(--saffron),var(--gold));
+  box-shadow:0 0 40px rgba(255,153,51,0.4);
+  font-size:3rem; margin:0 auto 20px; display:flex;
+}
+
+/* ══ SHARE BTN ══ */
+.btn-share {
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  width:100%; max-width:360px;
+  padding:18px 28px; border-radius:16px; border:none; cursor:pointer;
+  background:linear-gradient(135deg,var(--saffron),var(--saffron2));
+  color:#fff; font-family:'Baloo 2',sans-serif; font-weight:800;
+  font-size:clamp(1rem,4vw,1.15rem);
+  box-shadow:0 6px 30px rgba(255,107,0,0.4);
+  transition:all 0.2s cubic-bezier(0.22,1,0.36,1);
+  letter-spacing:0.5px;
+  position:relative; overflow:hidden;
+}
+.btn-share::before {
+  content:''; position:absolute; top:0;left:-100%;width:60%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,0.2),transparent);
+  animation:shimmer 2.5s infinite;
+}
+@keyframes shimmer { to{left:140%;} }
+.btn-share:hover { transform:translateY(-3px); box-shadow:0 10px 40px rgba(255,107,0,0.5); }
+.btn-share:active { transform:scale(0.97); }
+
+/* ══ FLOWERS TOP ══ */
+.flower-row {
+  display:flex; justify-content:center; gap:8px;
+  flex-wrap:wrap; margin-bottom:20px;
+  font-size:1.6rem;
+}
+
+/* ══ SCROLL REVEAL ══ */
+.reveal {
+  opacity:0; transform:translateY(30px);
+  transition:all 0.7s cubic-bezier(0.22,1,0.36,1);
+}
+.reveal.visible { opacity:1; transform:translateY(0); }
+
+/* ══ RANGOLI BORDER ══ */
+.rangoli-border {
+  border-top: 3px solid transparent;
+  border-image: linear-gradient(90deg, transparent, var(--saffron), var(--gold), var(--saffron), transparent) 1;
+  margin: 0 0 0 0;
+}
+
+/* ══ BLESSING CARD ══ */
+.blessing {
+  background:linear-gradient(135deg,#FFF8EC,#FFFAF0);
+  border:2px solid rgba(247,201,72,0.4);
+  border-radius:20px; padding:24px;
+  text-align:center; margin:16px 0;
+  box-shadow:0 4px 20px rgba(247,201,72,0.15), inset 0 0 40px rgba(255,153,51,0.03);
+}
+.blessing-text {
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:clamp(1.05rem,4.5vw,1.25rem);
+  line-height:1.9; color:var(--text-dark);
+}
+.blessing-icon { font-size:2rem; margin-bottom:10px; display:block; }
+
+/* ══ FOOTER ══ */
+footer {
+  background:var(--deep); color:rgba(255,255,255,0.4);
+  text-align:center; padding:20px;
+  font-size:0.75rem; letter-spacing:1px;
+}
+footer span { color:var(--saffron); }
+
+/* ══ SUBTLE DOTS PATTERN ══ */
+.dots-bg::after {
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background-image: radial-gradient(circle,rgba(255,153,51,0.08) 1px,transparent 1px);
+  background-size:24px 24px;
+}
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════
+     HERO
+════════════════════════════ -->
+<section class="hero">
+  <!-- floating decos -->
+  <div class="hero-deco" style="top:8%;left:5%;--dur:7s;--tx:15px;--ty:-12px;--rot:12deg;">🌸</div>
+  <div class="hero-deco" style="top:12%;right:6%;--dur:9s;--tx:-10px;--ty:-18px;--rot:-15deg;">🪔</div>
+  <div class="hero-deco" style="bottom:18%;left:8%;--dur:11s;--tx:12px;--ty:10px;--rot:8deg;">🌺</div>
+  <div class="hero-deco" style="bottom:14%;right:5%;--dur:8s;--tx:-8px;--ty:-14px;--rot:-10deg;">✨</div>
+  <div class="hero-deco" style="top:35%;left:3%;--dur:10s;--tx:8px;--ty:-20px;--rot:20deg;font-size:1.2rem;">🌼</div>
+  <div class="hero-deco" style="top:40%;right:4%;--dur:6s;--tx:-12px;--ty:10px;--rot:-8deg;font-size:1.2rem;">🍀</div>
+
+  <div class="hero-inner">
+    <div class="hero-tag">💛 प्रेमाचं पत्र</div>
+    <div class="diya-wrap">
+      <span class="diya-emoji">🪔</span>
+    </div>
+    <h1 class="hero-title">
+      आई आणि<br><span>बाबा</span>
+    </h1>
+    <p class="hero-sub">
+      जगातील सर्वात मोठं प्रेम —<br>
+      जे शब्दांत सांगता येत नाही,<br>
+      पण मनात कायम राहतं...
+    </p>
+  </div>
+
+  <div class="scroll-cue">
+    <div class="scroll-arrow">↓</div>
+    <div>खाली वाचा</div>
+  </div>
+</section>
+
+<!-- ════════════════════════════
+     AAI SECTION
+════════════════════════════ -->
+<section class="aai-section">
+  <div class="section-inner">
+
+    <div class="reveal">
+      <div class="sec-label">💗 आईसाठी</div>
+    </div>
+
+    <div class="emotion-card aai reveal" style="animation-delay:0.1s;">
+      <span class="emotion-emoji">👩‍👧</span>
+      <div class="emotion-title">आई — माझी पहिली गुरू</div>
+      <div class="emotion-body">
+        तू रात्री जागलीस जेव्हा मला ताप होता.<br>
+        तू हसलीस जेव्हा माझं पहिलं पाऊल पडलं.<br>
+        तू रडलीस जेव्हा मी शाळेत गेलो पहिल्यांदा.<br>
+        <br>
+        <span class="hl-pink">आई, तुझ्या प्रेमापुढे सारं जग फिकं आहे.</span>
+      </div>
+    </div>
+
+    <div class="letter-wrap reveal">
+      <div class="letter-header">आईला प्रेमपत्र 💌</div>
+      <div class="letter-body">
+        <p>आई,</p>
+        <p>तू सकाळी उठून स्वयंपाक केलास, मला जेवण दिलंस, माझ्या बॅगेत डबा भरलास — <span class="hl-pink">हे सगळं तू कधी कुठे सांगितलं नाहीस, पण मला माहीत आहे.</span></p>
+        <p>माझ्या प्रत्येक परीक्षेत तू देवाला साकडं घातलंस. माझ्यापेक्षा जास्त तू काळजी केलीस.</p>
+        <p>जेव्हा मला वाटायचं की कुणाला माझी पर्वा नाही, तेव्हा तुझा हात डोक्यावर असायचाच.</p>
+        <p><span class="hl-saffron">आई, तू माझ्यासाठी सगळं केलंस. आज मी सांगतो — तुझा मुलगा/मुलगी तुझ्यावर खूप प्रेम करतो.</span></p>
+      </div>
+      <div class="letter-sign">— तुझा/तुझी मुलगा/मुलगी 🌸</div>
+    </div>
+
+    <div class="divider reveal"><div class="divider-line"></div><div class="divider-icon">🌺</div><div class="divider-line"></div></div>
+
+    <div class="quote-block reveal">
+      <div class="quote-text">
+        आईच्या कुशीत शिरलं की जगातील सगळ्या काळज्या विसरतात —<br>
+        ती कूस म्हणजे देवाचं घर आहे.
+      </div>
+      <div class="quote-author">— मराठी संस्कृती</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════
+     BABA SECTION
+════════════════════════════ -->
+<section class="baba-section">
+  <div class="section-inner">
+
+    <div class="reveal">
+      <div class="sec-label">💛 बाबांसाठी</div>
+    </div>
+
+    <div class="emotion-card baba reveal">
+      <span class="emotion-emoji" style="animation-delay:0.5s;">👨‍👦</span>
+      <div class="emotion-title">बाबा — माझा आधार</div>
+      <div class="emotion-body">
+        बाबांनी कधीच सांगितलं नाही की त्यांना किती त्रास झाला.<br>
+        ते शांत राहिले, कठोर राहिले — <span class="hl-gold">पण आतून ते किती मऊ आहेत हे फक्त मलाच माहीत आहे.</span><br><br>
+        बाबा बोलत नाहीत जास्त,<br>
+        पण त्यांचं प्रेम त्यांच्या प्रत्येक कृतीत दिसतं.
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="frame-row">
+        <div class="frame">👨</div>
+        <div class="frame-text">
+          <h3>बाबा — एक शब्द, हजार अर्थ</h3>
+          <p>बाबा म्हणजे सकाळी लवकर उठून कामावर जाणारे हात. बाबा म्हणजे रात्री उशिरा घरी येऊनही आपल्याला विचारणारे डोळे.</p>
+        </div>
+      </div>
+
+      <div class="love-stat">
+        <div class="lstat">
+          <div class="lstat-label">काळजी</div>
+          <div class="lstat-track"><div class="lstat-fill" style="width:100%;background:linear-gradient(90deg,#FF9933,#FF6B00);"></div></div>
+          <div class="lstat-val">∞</div>
+        </div>
+        <div class="lstat">
+          <div class="lstat-label">मेहनत</div>
+          <div class="lstat-track"><div class="lstat-fill" style="width:100%;background:linear-gradient(90deg,#F7C948,#E8A020);"></div></div>
+          <div class="lstat-val">∞</div>
+        </div>
+        <div class="lstat">
+          <div class="lstat-label">त्याग</div>
+          <div class="lstat-track"><div class="lstat-fill" style="width:98%;background:linear-gradient(90deg,#138808,#1DB510);"></div></div>
+          <div class="lstat-val">∞</div>
+        </div>
+        <div class="lstat">
+          <div class="lstat-label">प्रेम</div>
+          <div class="lstat-track"><div class="lstat-fill" style="width:100%;background:linear-gradient(90deg,#FF6B8A,#FF3D6A);"></div></div>
+          <div class="lstat-val">∞</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="blessing reveal">
+      <span class="blessing-icon">🙏</span>
+      <div class="blessing-text">
+        बाबा म्हणजे उन्हात सावली,<br>
+        पावसात छत्री,<br>
+        अंधारात दिवा,<br>
+        आणि संकटात <strong>खंबीर आधार.</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════
+     TOGETHER SECTION
+════════════════════════════ -->
+<section class="together-section">
+  <div class="section-inner">
+
+    <div class="reveal">
+      <div class="sec-label">🌟 आई-बाबा एकत्र</div>
+    </div>
+
+    <div class="emotion-card both reveal" style="text-align:center;">
+      <span class="emotion-emoji">👨‍👩‍👧</span>
+      <div class="emotion-title">माझं घर, माझं विश्व</div>
+      <div class="emotion-body">
+        आई-बाबा म्हणजे फक्त आई-बाबा नाहीत —<br>
+        ते माझं संपूर्ण बालपण आहेत,<br>
+        माझ्या स्वप्नांचा पाया आहेत,<br>
+        <span class="hl-saffron">माझ्या जगण्याचं कारण आहेत.</span>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div style="text-align:center;margin-bottom:18px;">
+        <div style="font-size:0.7rem;color:var(--text-light);text-transform:uppercase;letter-spacing:2px;margin-bottom:10px;">आपला प्रवास</div>
+        <div style="display:flex;justify-content:center;gap:0;align-items:center;">
+          <div style="text-align:center;padding:0 12px;">
+            <div style="font-size:2.5rem;">👶</div>
+            <div style="font-size:0.72rem;color:var(--text-light);margin-top:4px;font-weight:600;">जन्म</div>
+          </div>
+          <div style="color:var(--saffron);font-size:1.2rem;margin:0 4px;">→</div>
+          <div style="text-align:center;padding:0 12px;">
+            <div style="font-size:2.5rem;">🧒</div>
+            <div style="font-size:0.72rem;color:var(--text-light);margin-top:4px;font-weight:600;">लहानपण</div>
+          </div>
+          <div style="color:var(--saffron);font-size:1.2rem;margin:0 4px;">→</div>
+          <div style="text-align:center;padding:0 12px;">
+            <div style="font-size:2.5rem;">🎒</div>
+            <div style="font-size:0.72rem;color:var(--text-light);margin-top:4px;font-weight:600;">शाळा</div>
+          </div>
+          <div style="color:var(--saffron);font-size:1.2rem;margin:0 4px;">→</div>
+          <div style="text-align:center;padding:0 12px;">
+            <div style="font-size:2.5rem;">🌟</div>
+            <div style="font-size:0.72rem;color:var(--text-light);margin-top:4px;font-weight:600;">भविष्य</div>
+          </div>
+        </div>
+      </div>
+      <p style="font-size:0.88rem;line-height:1.8;color:var(--text-mid);text-align:center;font-weight:500;">
+        <span class="hl-saffron">प्रत्येक पावलावर आई-बाबा होते.</span><br>
+        पुढेही असतीलच — कारण त्यांचं प्रेम कधी संपत नाही.
+      </p>
+    </div>
+
+    <div class="quote-block reveal">
+      <div class="quote-text">
+        आई-बाबांनी दिलेलं संस्कार म्हणजे जगातील सर्वात मोठी संपत्ती —<br>
+        ती कुणाला विकत घेता येत नाही, दुकानात मिळत नाही.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════
+     PROMISE SECTION
+════════════════════════════ -->
+<section class="promise-section">
+  <div class="section-inner" style="text-align:center;">
+
+    <div class="sec-label reveal">⭐ माझी प्रतिज्ञा</div>
+    <div class="promise-title reveal">मी वचन देतो/देते...</div>
+    <div class="promise-sub reveal">आई-बाबांसाठी हे सगळं करण्याचा</div>
+
+    <div class="promise-items">
+      <div class="promise-item reveal" style="animation-delay:0.1s;">
+        <div class="promise-item-icon">📚</div>
+        <div class="promise-item-text">
+          <div class="promise-item-title">मन लावून शिकेन</div>
+          <div class="promise-item-desc">तुम्ही माझ्यासाठी किती कष्ट केलेत त्याची जाणीव ठेवेन. प्रत्येक परीक्षेत आपलं नाव उज्ज्वल करेन.</div>
+        </div>
+      </div>
+      <div class="promise-item reveal" style="animation-delay:0.2s;">
+        <div class="promise-item-icon">🤝</div>
+        <div class="promise-item-text">
+          <div class="promise-item-title">तुमच्या स्वप्नांसाठी झटेन</div>
+          <div class="promise-item-desc">तुम्ही माझ्यासाठी तुमची स्वप्नं विसरलात. आता मी तुमची स्वप्नं पूर्ण करेन.</div>
+        </div>
+      </div>
+      <div class="promise-item reveal" style="animation-delay:0.3s;">
+        <div class="promise-item-icon">🏠</div>
+        <div class="promise-item-text">
+          <div class="promise-item-title">घर आणि मन सांभाळेन</div>
+          <div class="promise-item-desc">तुम्ही म्हातारे झाल्यावर तुमच्या जवळ राहेन. एकट्याने जगू देणार नाही.</div>
+        </div>
+      </div>
+      <div class="promise-item reveal" style="animation-delay:0.4s;">
+        <div class="promise-item-icon">💛</div>
+        <div class="promise-item-text">
+          <div class="promise-item-title">प्रेम कधी कमी होऊ देणार नाही</div>
+          <div class="promise-item-desc">जगाच्या कुठल्याही कोपऱ्यात असलो तरी मनात तुम्हीच असाल.</div>
+        </div>
+      </div>
+      <div class="promise-item reveal" style="animation-delay:0.5s;">
+        <div class="promise-item-icon">🌟</div>
+        <div class="promise-item-text">
+          <div class="promise-item-title">तुमचं नाव रोशन करेन</div>
+          <div class="promise-item-desc">लोक म्हणतील — "हा/ही मुलगा/मुलगी त्या आई-बाबांचा/बाबांची आहे!" — हेच माझं ध्येय आहे.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════
+     BEAUTIFUL MESSAGES
+════════════════════════════ -->
+<section style="background:linear-gradient(180deg,#FFFDF5,#FFF8EC);padding:60px 20px;">
+  <div class="section-inner">
+
+    <div class="sec-label reveal">🌸 हृदयातून</div>
+
+    <div style="display:flex;flex-direction:column;gap:16px;">
+
+      <div class="blessing reveal">
+        <span class="blessing-icon">🌅</span>
+        <div class="blessing-text">
+          आई, तू माझ्यासाठी सकाळी उठलीस हजारो वेळा —<br>
+          मी त्याची परतफेड करू शकत नाही,<br>
+          <strong>पण तुझ्यासाठी माझं आयुष्य समर्पित आहे.</strong>
+        </div>
+      </div>
+
+      <div class="blessing reveal">
+        <span class="blessing-icon">🌳</span>
+        <div class="blessing-text">
+          बाबा, तुम्ही झाडासारखे आहात —<br>
+          उन्हात स्वतः जळत राहिलात,<br>
+          <strong>पण मला नेहमी सावली दिलीत.</strong>
+        </div>
+      </div>
+
+      <div class="blessing reveal">
+        <span class="blessing-icon">✨</span>
+        <div class="blessing-text">
+          माझ्या प्रत्येक यशामागे<br>
+          आई-बाबांचे अश्रू आणि प्रार्थना आहेत —<br>
+          <strong>हे मी कधीही विसरणार नाही.</strong>
+        </div>
+      </div>
+
+      <div class="quote-block reveal" style="border-left-color:var(--pink);">
+        <div class="quote-text">
+          देव सगळीकडे पोहोचू शकत नाही म्हणून त्याने <strong>आई</strong> बनवली —<br>
+          आणि आयुष्याचा मार्ग दाखवण्यासाठी <strong>बाबा</strong> दिले.
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════
+     FINAL SECTION
+════════════════════════════ -->
+<section class="final-section">
+  <div class="section-inner">
+
+    <div class="flower-row reveal">
+      <span>🌸</span><span>🪔</span><span>🌺</span><span>✨</span><span>🌼</span><span>💫</span><span>🌸</span>
+    </div>
+
+    <div class="namaste-wrap reveal">
+      <span style="font-size:3rem;">🙏</span>
+    </div>
+
+    <div class="final-big reveal">
+      आई-बाबा,<br>
+      <span>तुम्ही आहात म्हणून</span><br>
+      मी आहे.
+    </div>
+
+    <span class="final-heart reveal">❤️</span>
+
+    <div style="max-width:360px;margin:0 auto 28px;" class="reveal">
+      <p style="font-size:clamp(0.9rem,3.5vw,1.05rem);line-height:1.85;color:var(--text-mid);font-weight:500;">
+        जगात खूप नाती असतात,<br>
+        पण <strong style="color:var(--saffron2)">आई-बाबांचं नातं</strong> सर्वात पवित्र असतं.<br>
+        त्यांना आज सांगा —<br>
+        <strong style="color:var(--text-dark);">"मी तुमच्यावर खूप प्रेम करतो/करते."</strong>
+      </p>
+    </div>
+
+    <div class="reveal" style="display:flex;justify-content:center;">
+      <button class="btn-share" onclick="shareLove()">
+        💛 आई-बाबांना हे पाठवा
+      </button>
+    </div>
+
+    <div style="margin-top:20px;font-size:0.8rem;color:var(--text-light);" class="reveal">
+      हे प्रेमाचं पान त्यांना आज दाखवा 🙏
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div>बनवलं <span>❤️</span> ने — तुमच्या आई-बाबांसाठी</div>
+  <div style="margin-top:4px;font-size:0.68rem;">प्रेम हीच खरी संपत्ती 🪔</div>
+</footer>
+
+<script>
+// ══ SCROLL REVEAL ══
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if(entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, 60);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin:'0px 0px -40px 0px' });
+
+reveals.forEach(el => observer.observe(el));
+
+// ══ SHARE ══
+function shareLove() {
+  const msg = `💛 आई आणि बाबा 💛\n\nतुम्ही आहात म्हणून मी आहे.\nतुमचं प्रेम माझ्यासाठी सर्वस्व आहे.\n\n🙏 तुमच्यावर खूप खूप प्रेम आहे! ❤️`;
+  if(navigator.share) {
+    navigator.share({ title:'आई-बाबा — माझं सर्वस्व 💛', text: msg });
+  } else if(navigator.clipboard) {
+    navigator.clipboard.writeText(msg);
+    alert('💛 संदेश कॉपी झाला! आता WhatsApp वर आई-बाबांना पाठवा 🙏');
+  } else {
+    alert(msg);
+  }
+}
+
+// ══ DIYA FLICKER EFFECT (CSS variable flicker) ══
+setInterval(() => {
+  document.querySelectorAll('.diya-emoji').forEach(el => {
+    const s = 0.85 + Math.random()*0.3;
+    el.style.transform = `scale(${s})`;
+    setTimeout(() => el.style.transform = 'scale(1)', 80);
+  });
+}, 2000 + Math.random()*1500);
+</script>
+</body>
+</html>
